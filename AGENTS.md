@@ -40,7 +40,7 @@ Each rule says what to do and why. The Agents Guide explains each one in full.
 - **Read a page before you change it, and keep its frontmatter.** It holds the title, description, and SEO settings, and a teammate may have changed the page since you last read it.
 - **Add every new page to `navigation`.** A deployment never publishes a page that isn't there, and search and llms.txt leave it out.
 - **When you rename or move a page, keep its old address working.** Change its path in `navigation`, update the links to it, and add a redirect from the old address in `redirects`. The Authoring MCP Server's `move_page` does all three.
-- **Keep `documentation.json` valid JSON.** If the deployment can't read it, it stops. Check a setting with `get_config_reference`, the Agents Guide, or the schema at `https://dashboard.documentation.ai/documentation.json` before you add it.
+- **Keep `documentation.json` valid JSON.** If the deployment can't read it, it stops. Check a setting with `get_config_reference`, the Agents Guide, or the schema at `https://app.documentation.ai/documentation.json` before you add it.
 - **Put images, videos, and files in the media library, not in this repository.** Pages, snippets, OpenAPI specs, and `documentation.json` live in this repository as usual, but a deployment never publishes media files committed here, so a page that points to one shows a broken image.
 - **Never write an API key into a file.** Anyone who can read this repository could use it. Keep it in an environment variable.
 - **Don't change `auth` in `documentation.json`.** The dashboard's Settings › Access Control sets who can read the site, and every deployment replaces `auth` with that setting.
